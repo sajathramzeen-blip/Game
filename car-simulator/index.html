@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Car Simulator with AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="container">
+        <canvas id="gameCanvas"></canvas>
+        
+        <!-- HUD Overlay -->
+        <div id="hud">
+            <div class="hud-panel">
+                <div class="speedometer">
+                    <div class="speed-value" id="speedValue">0</div>
+                    <div class="speed-label">KM/H</div>
+                </div>
+                <div class="gear-indicator" id="gearIndicator">N</div>
+            </div>
+            
+            <div class="hud-panel">
+                <div class="info-item">
+                    <span class="label">Distance</span>
+                    <span class="value" id="distanceValue">0.0 km</span>
+                </div>
+                <div class="info-item">
+                    <span class="label">Time</span>
+                    <span class="value" id="timeValue">00:00</span>
+                </div>
+            </div>
+            
+            <div class="hud-panel">
+                <div class="ai-status" id="aiStatus">
+                    <div class="status-indicator"></div>
+                    <span>AI: Manual Mode</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Control Panel -->
+        <div id="controls">
+            <button id="startBtn" class="control-btn">Start Engine</button>
+            <button id="aiBtn" class="control-btn">Enable AI</button>
+            <button id="resetBtn" class="control-btn">Reset</button>
+        </div>
+        
+        <!-- Instructions -->
+        <div id="instructions">
+            <h3>Controls</h3>
+            <p>W/↑ - Accelerate | S/↓ - Brake | A/D - Steer | Space - Handbrake</p>
+        </div>
+    </div>
+    
+    <script type="module" src="main.js"></script>
+</body>
+</html>
